@@ -21,5 +21,6 @@ echo '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | node dist/src/stdio.js
 
 ## Full Commercial Edition & Starter Kits
 Need all **5 live MCP tools** (CISA KEV, Greenhouse/Lever ATS Jobs, DefiLlama Yields, NIH ClinicalTrials, Breakout GitHub Velocity) + constant-time Bearer / RapidAPI auth gate + automated test suite + drop-in Claude/Cursor configs?
-- **Starter Kits Store**: https://gootventure.gumroad.com
+- **Full 5-Tool Production MCP + Cloudflare Workers Kit ($49)**: https://gootventure.gumroad.com/l/owcryh
+- **All Starter Kits Store ($19–$49)**: https://gootventure.gumroad.com
 - **Custom Enterprise Data / MCP / Voice AI Builds**: https://alexgootvn4-0605.github.io/devintel-studio/
