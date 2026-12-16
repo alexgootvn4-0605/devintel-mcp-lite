@@ -1,0 +1,14 @@
+{
+  "name": "devintel-mcp-lite",
+  "version": "1.0.0",
+  "description": "Minimal zero-dependency TypeScript MCP (2025-03-26) server for Cloudflare Workers & stdio — live CISA KEV vulnerability lookup tool.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start:stdio": "tsc && node dist/src/stdio.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
