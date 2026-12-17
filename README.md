@@ -1,5 +1,7 @@
 # DevIntel MCP Lite — Zero-Dependency Cloudflare Workers + Stdio MCP Server (TypeScript)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alexgootvn4-0605-devintel-mcp-lite-8e95efc6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alexgootvn4-0605-devintel-mcp-lite-8e95efc6)
+
 Minimal, zero-runtime-dependency Model Context Protocol (`2025-03-26`) server written in TypeScript that runs both as a **Cloudflare Worker (Streamable HTTP)** and as a **local `stdio` server** for Claude Desktop, Cursor, Windsurf, and Claude Code.
 
 Exposes a live, zero-API-key cybersecurity intelligence tool backed by the official CISA Known Exploited Vulnerabilities (KEV) catalog.
