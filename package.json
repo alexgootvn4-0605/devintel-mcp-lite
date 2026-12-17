@@ -2,7 +2,26 @@
   "name": "devintel-mcp-lite",
   "version": "1.0.0",
   "description": "Minimal zero-dependency TypeScript MCP (2025-03-26) server for Cloudflare Workers & stdio — live CISA KEV vulnerability lookup tool.",
+  "license": "MIT",
   "type": "module",
+  "bin": {
+    "devintel-mcp-lite": "dist/src/stdio.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexgootvn4-0605/devintel-mcp-lite.git"
+  },
+  "homepage": "https://github.com/alexgootvn4-0605/devintel-mcp-lite#readme",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cisa-kev",
+    "cve",
+    "cybersecurity",
+    "cloudflare-workers",
+    "stdio",
+    "typescript"
+  ],
   "scripts": {
     "build": "tsc",
     "start:stdio": "tsc && node dist/src/stdio.js"

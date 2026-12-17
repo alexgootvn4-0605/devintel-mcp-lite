@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import * as readline from 'node:readline';
 import { handleMcp, type JsonRpcReq } from './worker.js';
 
