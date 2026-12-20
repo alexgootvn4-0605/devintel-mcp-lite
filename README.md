@@ -68,10 +68,17 @@ Listed for discovery in the [Glama MCP Servers Directory](https://glama.ai/mcp/s
 - **Open-Source Proxy-Free Data & MCP Catalog**: https://github.com/alexgootvn4-0605/proxy-free-data-extractors-and-mcp-catalog
 - **Public Apify Store Actors (256MB RAM, Proxy-Free)**: https://apify.com/thoughtful_jujube_nf1
 - **6 Free Zero-Login Browser Data Tools (CSV/JSON)**: https://alexgootvn4-0605.github.io/devintel-free-tools/
-- **RapidAPI Hub Profile & Hosted Edge Gateways**: https://rapidapi.com/user/NguyenHuy-4D7dNhNGk
-  - Cyber / ClinicalTrials / Federal Register / openFDA: https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/devintel-cybersec-clinical-trials-fda-regtech-api
-  - Startup / DeFi / Hiring / SEC EDGAR: https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/devintel-startup-defi-hiring-sec-api
-  - OSS / AI Papers / WordPress / Remote Jobs: https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/devintel-oss-ai-papers-wordpress-remote-jobs-api
+- **RapidAPI Hub Profile (14 Public APIs, Free Basic Tier)**: https://rapidapi.com/user/NguyenHuy-4D7dNhNGk
+  - CISA KEV Vulnerability Catalog API: https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/cisa-kev-vulnerability-catalog-api
+  - SEC EDGAR Company Filings API: https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/sec-edgar-company-filings-api2
+  - YouTube Video Transcript Extractor API: https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/youtube-video-transcript-extractor-api
+  - Google Ads Transparency Scraper API: https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/google-ads-transparency-scraper-api1
+  - YC Startups Directory API: https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/yc-startups-directory-api
+  - Clinical Trials Research API: https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/clinical-trials-research-api
+  - FDA Recalls Enforcement API: https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/fda-recalls-enforcement-api1
+  - Remote Tech Jobs API: https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/remote-tech-jobs-api
+  - Product Hunt Daily Launches API: https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/product-hunt-daily-launches-api
+  - Chrome Web Store Extensions API: https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/chrome-web-store-extensions-api
 
 ## Full Commercial Edition, Starter Kits & B2B Consulting
 
